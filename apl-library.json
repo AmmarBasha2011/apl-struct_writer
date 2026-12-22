@@ -1,0 +1,20 @@
+{
+  "name": "struct_writer",
+  "package": "struct-writer",
+  "version": "1.0.0",
+  "title": "مكتبة struct_writer للغة APL",
+  "description": "مكتبة struct_writer للغة APL. كلمات عربية للغة APL تلف حزمة struct_writer.",
+  "entry": "struct_writer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "struct-writer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "struct_writer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-struct_writer"
+}
