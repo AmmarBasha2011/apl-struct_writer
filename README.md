@@ -1,3 +1,5 @@
+Last updated: 2026-12-22
+
 # مكتبة struct_writer للغة APL
 
 مكتبة struct_writer للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `struct_writer`.
